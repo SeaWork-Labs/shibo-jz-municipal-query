@@ -1,0 +1,6 @@
+{
+  "display_name": "市政工程招标查询",
+  "display_name_en": "Municipal Works Tender Search",
+  "description_zh": "按市政细分领域（道路、桥梁、给排水管网、雨污分流、泵站排涝、污水处理、垃圾处理、地下管廊、城市更新、市政照明）结合地区、时间、规模与建设单位，查询全国市政基础设施招标公告与中标（成交）结果，输出招标方式、控制价或中标金额、报名截止、开标时间与原发布网页，支持导出。",
+  "description_en": "Searches nationwide municipal infrastructure tenders by sub-domain — urban roads, city bridges, water supply and drainage networks, storm-sewer separation, pumping and flood control, wastewater treatment, waste handling, utility tunnels, urban renewal and street lighting — together with region, date, scale and owner, returning tender method, control price or award amount, registration deadline, bid opening time and the source web page."
+}
